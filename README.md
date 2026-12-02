@@ -1,4 +1,4 @@
-# Hi, I'm Ashok Sulthan 👋
+# Hi, I'm Ashok 👋
 
 ### Quality Engineering | Technical Product Management | AI Product Development
 
