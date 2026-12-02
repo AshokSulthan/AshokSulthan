@@ -1,64 +1,126 @@
-# Hi, I’m Ashok 👋
+# Hi, I'm Ashok Sulthan 👋
 
-### Senior SDET And E2E Product Manager | AI-Assisted Automation | Web, Mobile & API Testing
+### Quality Engineering | Technical Product Management | AI Product Development
 
-I build maintainable automation frameworks and lead end-to-end testing for enterprise applications across web, mobile, APIs, and databases.
+I'm a Senior SDET and Quality Engineering professional with 8+ years of experience across enterprise applications, automation engineering, software testing, and cross-functional product delivery.
 
-My work combines hands-on quality engineering with testing leadership. I coordinate with product teams and global stakeholders to align testing priorities, communicate risks, and support release readiness representing the testing team in global discussions.
+I work at the intersection of engineering, product strategy, and artificial intelligence, focusing on building reliable, scalable, and user-centered products.
 
-I use **Cursor, GitHub Copilot, and OpenAI Codex extensively** in my testing workflow, with a focus on AI-assisted engineering and self-healing test automation.
+My approach combines technical expertise, product thinking, risk-based prioritization, and evidence-driven decision-making to support business objectives and customer outcomes.
 
-## Career Highlights
+---
 
-- **Automation impact:** Built and deployed end-to-end automation frameworks using Selenium, Cypress, and Tosca, reducing manual testing effort by **70%**.
-- **Testing leadership:** Led end-to-end testing while coordinating with product teams to align coverage with business priorities.
-- **Global collaboration:** Represented the testing team in global discussions on testing progress, quality risks, and release readiness.
-- **Mobile testing:** Performed manual and automated testing of native applications and mobile web experiences.
-- **API automation:** Designed REST Assured test suites to validate service behavior and system integrations.
-- **Database validation:** Developed SQL checks to verify data accuracy across application workflows.
-- **Framework maintainability:** Created reusable automation components to reduce duplication and simplify maintenance.
-- **Enterprise delivery:** Delivered testing solutions for government agencies and Fortune 500 clients, including support for UPS logistics projects across Europe and North America.
+## Areas of Expertise
 
-## AI-Assisted Quality Engineering
+### Quality Engineering & Automation
 
-AI-assisted testing is a core part of my engineering workflow.
+- Enterprise test automation and framework design
+- Risk-based testing and release readiness
+- Web and mobile application testing, including native apps and mobile web
+- Manual, exploratory, functional, regression, and end-to-end testing
+- UI, API, and database validation
+- CI/CD integration and automated quality gates
+- Defect analysis and continuous quality improvement
+- AI-assisted automation and self-healing test frameworks
 
-- **AI coding tools:** Cursor, GitHub Copilot, and OpenAI Codex.
-- **Areas of focus:** AI-assisted test development and self-healing automation.
-- **Quality principles:** Review generated code, validate assertions against requirements, and preserve the original intent of each test.
-- **Self-healing approach:** Keep automated recovery reviewable so tests can adapt to application changes without hiding genuine defects.
+### Product Management & Strategy
+
+- Product discovery and problem definition
+- Requirements and acceptance criteria
+- Product prioritization and roadmap planning
+- Success metrics and evaluation strategies
+- Stakeholder collaboration and release decisions
+
+### AI Product Development
+
+- LLM-powered application prototyping
+- Prompt engineering and policy-grounded responses
+- AI evaluation and regression testing
+- Human-in-the-loop workflows
+- Responsible AI and safety guardrails
+- AI-assisted software development
+
+---
+
+## Featured Projects
+
+### [Quality Engineering Leadership Lab](https://github.com/AshokSulthan/Playwright_QA)
+
+A runnable sample application demonstrating quality engineering leadership, automation architecture, and evidence-based release decisions.
+
+**Highlights:**
+
+- Playwright and TypeScript automation
+- Playwright and TypeScript automation framework
+- Desktop and mobile browser testing
+- Risk-based test strategy and coverage prioritization
+- Automated CI/CD quality gates
+- Architecture decision records
+- Test reporting and failure analysis
+- GO/NO-GO release assessment
+- Human accountability for release decisions
+
+**Technologies:** Playwright, TypeScript, JavaScript, Node.js, GitHub Actions
+
+### RefundAssist AI | AI Product Management & Quality Engineering
+
+A working AI-assisted refund policy copilot demonstrating end-to-end product development, from problem discovery and solution design to prototyping, evaluation, and release readiness.
+
+**Highlights:**
+
+- Product discovery, PRD, roadmap, and prioritization
+- Policy-grounded recommendations and decision support
+- Human-in-the-loop workflows and responsible AI guardrails
+- Automated regression testing: 13/13 passed
+- Offline evaluations: 14/14 passed
+- GitHub Actions CI/CD quality gates
+- Product adoption, success metrics, and scaling strategy
+- Optional Claude API integration
+**Technologies:** Python, JavaScript, HTML, CSS, Claude API, GitHub Actions
+
+**Status:** Functional prototype with successful automated quality checks. Live LLM validation and security review are pending.
+
+---
 
 ## Technical Toolkit
 
-| Area | Technologies & Experience |
+| Domain | Technologies & Practices |
 |---|---|
-| **AI-Assisted Engineering** | Cursor, GitHub Copilot, OpenAI Codex |
-| **Languages** | TypeScript, C#, Java, SQL |
-| **UI Automation** | Selenium, Cypress, Tosca, TestCafe |
-| **Mobile Testing** | Native apps, mobile web, manual and automated testing |
-| **API Testing** | REST Assured, integration testing |
-| **Database Testing** | SQL validation, PostgreSQL, MongoDB, DB2 |
-| **CI/CD & Cloud** | Jenkins, Azure |
-| **Testing Practices** | End-to-end, regression, functional testing, BDD, TDD |
-| **Test Management** | Jira, TFS, PractiTest, ALM/QC |
-| **Delivery Methods** | Agile, Waterfall |
+| Automation | Playwright, Selenium, Cypress |
+| Programming | TypeScript, JavaScript, Java, Python, SQL |
+| API & Data | REST Assured, REST APIs, Postman, SQL validation, PostgreSQL, MongoDB, DB2 |
+| CI/CD | GitHub Actions, Jenkins |
+| Product Management | PRDs, roadmaps, prioritization, MVPs, acceptance criteria, product metrics |
+| AI Engineering | LLM prototyping, prompt design, evaluation frameworks, self-healing automation |
+| AI Development Tools |	Cursor, GitHub Copilot, OpenAI Codex, Grok Build |
+| Delivery | Agile/Scrum, Jira, stakeholder collaboration, release governance |
 
-## How I Approach Quality
+---
 
-- **Start with business risk:** Prioritize critical user journeys and integration points.
-- **Make automation useful:** Build tests that provide reliable feedback and clear failure reports.
-- **Design for maintenance:** Keep test code readable, reusable, and easy to troubleshoot.
-- **Connect teams:** Align testing with development, product priorities, and release decisions.
-- **Apply AI thoughtfully:** Accelerate engineering while retaining accountability for test quality.
+**Product Thinking in Quality Engineering**
+I believe quality engineering goes beyond identifying defects. It contributes directly to product decisions, customer experience, and business outcomes.
+- Customer-first thinking: Understand user journeys and the problems that matter most.
+- Risk-based prioritization: Focus engineering and testing efforts on critical business workflows.
+- Testable requirements: Translate product expectations into clear acceptance criteria.
+- Evidence-driven decisions: Use automation, metrics, and feedback to support release readiness.
+- Human accountability: Automated quality gates inform decisions, but people remain responsible for final approval.
+- Continuous improvement: Learn from defects, user feedback, and delivery outcomes.
 
-## Current Focus
+## My Approach
 
-- Advancing AI-assisted testing and self-healing automation.
-- Deepening my expertise in C# and .NET testing for enterprise applications.
-- Improving the reliability and maintainability of end-to-end automation.
+**Discover → Prioritize → Design → Build → Validate → Measure → Iterate**
 
-## Let’s Connect
+- Start with the user problem and business objective.
+- Prioritize based on impact, risk, and effort.
+- Define clear requirements and measurable success criteria.
+- Validate through prototypes, automation, and evaluations.
+- Use evidence to support accountable decisions.
+- Improve continuously through feedback and learning.
 
-I’m interested in quality engineering, AI-assisted automation, and leading testing across complex enterprise systems.
+---
 
-📫 [Email me](mailto:ashoksulthan@hotmail.com)
+## Connect With Me
+- [Email](mailto:ashoksulthan@hotmail.com)
+- [GitHub](https://github.com/AshokSulthan)
+
+*Portfolio projects use sample applications, fictional policies, and synthetic data. They are independent of proprietary employer systems.*
