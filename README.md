@@ -64,7 +64,7 @@ A runnable sample application demonstrating quality engineering leadership, auto
 
 **Technologies:** Playwright, TypeScript, JavaScript, Node.js, GitHub Actions
 
-### RefundAssist AI | AI Product Management & Quality Engineering
+### [RefundAssist AI | AI Product Management & Quality Engineering](https://github.com/AshokSulthan/refundassist-ai))
 
 A working AI-assisted refund policy copilot demonstrating end-to-end product development, from problem discovery and solution design to prototyping, evaluation, and release readiness.
 
@@ -100,7 +100,7 @@ A working AI-assisted refund policy copilot demonstrating end-to-end product dev
 
 ---
 
-**Product Thinking in Quality Engineering**
+## **Product Thinking in Quality Engineering**
 I believe quality engineering goes beyond identifying defects. It contributes directly to product decisions, customer experience, and business outcomes.
 - Customer-first thinking: Understand user journeys and the problems that matter most.
 - Risk-based prioritization: Focus engineering and testing efforts on critical business workflows.
