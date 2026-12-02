@@ -23,11 +23,13 @@ My approach combines technical expertise, product thinking, risk-based prioritiz
 - Defect analysis and continuous quality improvement
 - AI-assisted automation and self-healing test frameworks
 
-### Product Management & Strategy
+### Product Management & Product Ownership
 
 - Product discovery and problem definition
-- Requirements and acceptance criteria
-- Product prioritization and roadmap planning
+- Business requirements, user stories, and acceptance criteria
+- Product backlog refinement and feature prioritization
+- Product strategy, roadmap planning, and MVP definition
+- Agile/Scrum delivery and sprint planning collaboration
 - Success metrics and evaluation strategies
 - Stakeholder collaboration and release decisions
 
@@ -87,6 +89,7 @@ A working AI-assisted refund policy copilot demonstrating end-to-end product dev
 | Domain | Technologies & Practices |
 |---|---|
 | Automation | Playwright, Selenium, Cypress |
+| Mobile Automation | Appium, native mobile apps, mobile web |
 | Programming | TypeScript, JavaScript, Java, Python, SQL |
 | API & Data | REST Assured, REST APIs, Postman, SQL validation, PostgreSQL, MongoDB, DB2 |
 | CI/CD | GitHub Actions, Jenkins |
