@@ -1,6 +1,6 @@
 # Hi, I’m Ashok 👋
 
-### Senior SDET | AI-Assisted Automation | Web, Mobile & API Testing
+### Senior SDET And E2E Product Manager | AI-Assisted Automation | Web, Mobile & API Testing
 
 I build maintainable automation frameworks and lead end-to-end testing for enterprise applications across web, mobile, APIs, and databases.
 
